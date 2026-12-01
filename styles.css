@@ -112,7 +112,7 @@ svg{flex-shrink:0}
 .work__copy p:not(.work__sub){margin-top:var(--s4);max-width:720px;font-size:16.8px;line-height:1.7}
 .work__photo{position:relative;margin:var(--s6) calc(-1 * var(--pad)) 0;aspect-ratio:3/2}
 .work__photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-@media (min-width:1024px){
+@media (min-width:768px){
   .work{padding-bottom:var(--wpad)}
   .work__copy{max-width:calc(50vw - max(var(--pad),(100vw - var(--container)) / 2 + var(--pad)) - clamp(32px,4vw,64px));padding:var(--s4) 0}
   .work__photo{position:absolute;top:0;bottom:0;left:50%;right:0;margin:0;aspect-ratio:auto}
@@ -186,7 +186,7 @@ svg{flex-shrink:0}
 }
 
 /* Photo band image starts at the page midline, like the Best Work and Independently Owned photos */
-@media (min-width:1024px){
+@media (min-width:768px){
   .xray-band img{left:50%;width:50%;object-position:60% 45%;-webkit-mask-image:none;mask-image:none}
 }
 
@@ -330,3 +330,4 @@ svg{flex-shrink:0}
   *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
   html{scroll-behavior:auto}
 }
+@media (min-width:768px){.xray-caption p{max-width:min(600px,calc(50vw - max(var(--pad),(100vw - var(--container)) / 2 + var(--pad)) - clamp(32px,4vw,64px)))}}
