@@ -189,7 +189,7 @@ svg{flex-shrink:0}
 /* Align the photo band image with the Best Work photo column (desktop grid) */
 @media (min-width:1024px){
   .xray-band{--cw:calc(min(100vw,var(--container)) - 2 * var(--pad));--gap:clamp(48px,6vw,96px);--photo-x:calc((100vw - min(100vw,var(--container))) / 2 + var(--pad) + (var(--cw) - var(--gap)) / 2 + var(--gap))}
-  .xray-band img{left:var(--photo-x);width:calc(100% - var(--photo-x));object-position:60% 45%;-webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.6) 6%,#000 12%);mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.6) 6%,#000 12%)}
+  .xray-band img{left:var(--photo-x);width:calc(100% - var(--photo-x));object-position:60% 45%;-webkit-mask-image:none;mask-image:none}
 }
 
 /* ---------- People ---------- */
